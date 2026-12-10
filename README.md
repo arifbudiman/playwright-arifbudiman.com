@@ -1,3 +1,5 @@
+[![Playwright Tests](https://github.com/arifbudiman/playwright-arifbudiman.com/actions/workflows/playwright.yml/badge.svg)](https://github.com/arifbudiman/playwright-arifbudiman.com/actions/workflows/playwright.yml)
+
 # playwright-arifbudiman.com
 
 Playwright test project for [arifbudiman.com](https://arifbudiman.com).
