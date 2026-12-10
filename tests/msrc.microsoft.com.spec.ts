@@ -8,6 +8,9 @@ const { test, expect } = playwright;
 const rawMailFolder = 'D:\\Users\\arifb\\Downloads\\rawMails\\';
 const url = 'https://msrc.microsoft.com/report/abuse?ThreatType=IpAddress&IncidentType=Spam';
 
+test.skip(!!process.env.CI, 'Disabled in CI');
+test.describe.configure({ mode: 'parallel' });
+
 test.describe('Report Spam', () => {
   try {
     const files = fs.readdirSync(rawMailFolder);
